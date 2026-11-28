@@ -158,8 +158,8 @@ const ISSUE_I18N = {
     'c5-search-placeholder': 'Buscar selección…',
     'c5-axis-y-rank':        'Posición en el ranking',
     'c5-axis-y-elo':         'Puntaje Elo',
-    'c5-sources':            'Datos: <a href="https://www.eloratings.net" target="_blank" rel="noopener">eloratings.net</a> (rating Elo de selecciones nacionales, valor al cierre de cada año —al 31 de diciembre; 2026, al 20 de julio—; serie 1901-2026). La "posición en el ranking" es el ranking mundial de eloratings.net. Inglaterra, Escocia, Gales e Irlanda del Norte van por separado (son miembros FIFA). Confederaciones según afiliación FIFA actual.',
-    'c5-sources-tpl':        'Datos: eloratings.net (rating Elo de selecciones nacionales, valor al cierre de cada año; 2026, al 20 de julio).',
+    'c5-sources':            'Datos: <a href="https://www.eloratings.net" target="_blank" rel="noopener">eloratings.net</a> (rating Elo de selecciones nacionales, valor al cierre de cada año —al 31 de diciembre; 2026, al 28 de noviembre—; serie 1901-2026). La "posición en el ranking" es el ranking mundial de eloratings.net. Inglaterra, Escocia, Gales e Irlanda del Norte van por separado (son miembros FIFA). Confederaciones según afiliación FIFA actual.',
+    'c5-sources-tpl':        'Datos: eloratings.net (rating Elo de selecciones nacionales, valor al cierre de cada año; 2026, al 28 de noviembre).',
 
     // Index del número (landing)
     'index-see':             'Ver gráfico →',
@@ -500,8 +500,8 @@ const ISSUE_I18N = {
     'c5-search-placeholder': 'Search team…',
     'c5-axis-y-rank':        'World ranking position',
     'c5-axis-y-elo':         'Elo rating',
-    'c5-sources':            'Data: <a href="https://www.eloratings.net" target="_blank" rel="noopener">eloratings.net</a> (Elo ratings of national teams, year-end value —December 31; 2026 as of July 20—; 1901-2026). "Ranking position" is the eloratings.net world ranking. England, Scotland, Wales and Northern Ireland are shown separately (all FIFA members). Confederations per current FIFA affiliation.',
-    'c5-sources-tpl':        'Data: eloratings.net (Elo ratings of national teams, year-end value; 2026 as of July 20).',
+    'c5-sources':            'Data: <a href="https://www.eloratings.net" target="_blank" rel="noopener">eloratings.net</a> (Elo ratings of national teams, year-end value —December 31; 2026 as of November 28—; 1901-2026). "Ranking position" is the eloratings.net world ranking. England, Scotland, Wales and Northern Ireland are shown separately (all FIFA members). Confederations per current FIFA affiliation.',
+    'c5-sources-tpl':        'Data: eloratings.net (Elo ratings of national teams, year-end value; 2026 as of November 28).',
 
     // Issue index (landing)
     'index-see':             'View chart →',

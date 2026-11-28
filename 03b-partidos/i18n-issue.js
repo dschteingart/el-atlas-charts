@@ -38,7 +38,7 @@ const ISSUE_I18N = {
     'c1-serie-total':      'Mundo',
     'c1-tt-debut-mas':     'más',
     'c1-tt-debut-none':    'Sin debuts',
-    'c1-sources':          'Datos: repo la base de resultados internacionales de Mart Jürisoo (martj42) (partidos internacionales 1872–junio 2026) y elaboración propia. Solo partidos entre miembros de la FIFA (219 selecciones históricas). Serie hasta 2025, último año completo.',
+    'c1-sources':          'Datos: repo la base de resultados internacionales de Mart Jürisoo (martj42) (partidos internacionales 1872–noviembre 2026) y elaboración propia. Solo partidos entre miembros de la FIFA (219 selecciones históricas). Serie hasta 2025, último año completo.',
     'c1-sources-tpl':      'Datos: la base de resultados internacionales de Mart Jürisoo (martj42) y elaboración propia. Solo partidos entre miembros de la FIFA. Serie 1872–2025.',
 
     // ---- Chart 2: el amistoso pierde terreno
@@ -216,7 +216,7 @@ const ISSUE_I18N = {
     'c6-hex-top':          'Ciudad con más',
     'c6-scope-neutral':    'en cancha neutral',
     'c6-tt-neutrales':     'en cancha neutral',
-    'c6-sources':          'Datos: la base de resultados internacionales de Mart Jürisoo (martj42) y elaboración propia, 1872–junio 2026. Ciudad administrativa tal como la registra la fuente (los conurbanos no se fusionan: Al Rayyan cuenta aparte de Doha). "Cancha neutral" = ninguno de los dos equipos jugaba de local. Tipos de competencia: misma clasificación que el gráfico del calendario. Coordenadas: Wikidata, GeoNames y OpenStreetMap.',
+    'c6-sources':          'Datos: la base de resultados internacionales de Mart Jürisoo (martj42) y elaboración propia, 1872–noviembre 2026. Ciudad administrativa tal como la registra la fuente (los conurbanos no se fusionan: Al Rayyan cuenta aparte de Doha). "Cancha neutral" = ninguno de los dos equipos jugaba de local. Tipos de competencia: misma clasificación que el gráfico del calendario. Coordenadas: Wikidata, GeoNames y OpenStreetMap.',
     'c6-sources-tpl':      'Datos: la base de resultados internacionales de Mart Jürisoo (martj42) y elaboración propia, 1872–jun 2026.',
 
     // ---- Chart 7: la era neutral
@@ -351,7 +351,7 @@ const ISSUE_I18N = {
     'c1-serie-total':      'World',
     'c1-tt-debut-mas':     'more',
     'c1-tt-debut-none':    'No debuts',
-    'c1-sources':          'Data: Mart Jürisoo (martj42) repo (international matches 1872–June 2026), own elaboration. Only matches between FIFA members (219 historical teams). Series through 2025, the last complete year.',
+    'c1-sources':          'Data: Mart Jürisoo (martj42) repo (international matches 1872–November 2026), own elaboration. Only matches between FIFA members (219 historical teams). Series through 2025, the last complete year.',
     'c1-sources-tpl':      'Data: Mart Jürisoo (martj42), own elaboration. FIFA members only. Series 1872–2025.',
 
     'c2-title':            'The friendly is losing ground',
@@ -523,7 +523,7 @@ const ISSUE_I18N = {
     'c6-hex-top':          'Top city',
     'c6-scope-neutral':    'at neutral venue',
     'c6-tt-neutrales':     'at neutral venue',
-    'c6-sources':          'Data: Mart Jürisoo (martj42), own elaboration, 1872–June 2026. Administrative city as recorded by the source (suburbs are not merged: Al Rayyan counts separately from Doha). "Neutral venue" = neither team played at home. Competition types: same classification as the calendar chart. Coordinates: Wikidata, GeoNames and OpenStreetMap.',
+    'c6-sources':          'Data: Mart Jürisoo (martj42), own elaboration, 1872–November 2026. Administrative city as recorded by the source (suburbs are not merged: Al Rayyan counts separately from Doha). "Neutral venue" = neither team played at home. Competition types: same classification as the calendar chart. Coordinates: Wikidata, GeoNames and OpenStreetMap.',
     'c6-sources-tpl':      'Data: Mart Jürisoo (martj42), own elaboration, 1872–Jun 2026.',
 
     'c7-title':            'Football is moving to neutral grounds',

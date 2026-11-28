@@ -23,7 +23,7 @@ import json, re, ssl, time, urllib.request
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[1] / "data-elo-series.js"
-ASOF = "2026-07-20"
+ASOF = "2026-11-28"
 HN_CODE = {"EN": ("ENG", "Inglaterra", "England"),
            "SQ": ("SCO", "Escocia", "Scotland"),
            "WA": ("WAL", "Gales", "Wales"),
