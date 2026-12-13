@@ -56,7 +56,7 @@ EN_HEAD = '''<title data-title-es="El Atlas del fútbol">The Atlas of football</
      desde index.html — NO editar a mano. Página completa (no redirección) para
      que el robot de X/Substack arme bien el card. -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="The Atlas · Mapping development">
+<meta property="og:site_name" content="The Atlas · Mapping development from Latin America">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://dschteingart.github.io/el-atlas-charts/03-futbol/index-en.html">
 <meta property="og:title" content="The Atlas of football">

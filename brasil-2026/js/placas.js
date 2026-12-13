@@ -1704,7 +1704,7 @@
       <div class="idx-footer">${MARCA.f1} · ${MARCA.f2} · 2026</div>
       <div class="idx-cta"><a class="atlas-cta" href="${SUBS[EN ? 'en' : 'es']}" target="_blank" rel="noopener">
         <span class="atlas-cta-eyebrow">${T('El Atlas · Newsletter', 'The Atlas · Newsletter')}</span>
-        <span class="atlas-cta-pitch">${T('Cartografías del desarrollo de América Latina y el mundo, con datos y gráficos interactivos.', 'Mapping development in Latin America and the world, with data and interactive charts.')}</span>
+        <span class="atlas-cta-pitch">${T('Cartografías del desarrollo de América Latina y el mundo, con datos y gráficos interactivos.', 'Mapping development from Latin America, with data and interactive charts.')}</span>
         <span class="atlas-cta-go">${T('Suscribite gratis', 'Subscribe for free')} →</span></a></div>
     </div>`;
     p.querySelectorAll('.lang-toggle [data-lang]').forEach(b => b.addEventListener('click', () => {

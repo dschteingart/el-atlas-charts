@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The world fame map — The Atlas</title>
+<meta name="description" content="Where famous figures were born: by country or region, absolute or per capita, from antiquity to today.">
+<meta name="robots" content="noindex">
+<!-- Landing EN para compartir: los crawlers leen este OG estático en inglés; al humano lo manda al
+     gráfico en inglés conservando los parámetros del link. -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Atlas · Mapping development from Latin America">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://dschteingart.github.io/el-atlas-charts/05-pantheon/percap-map-en.html">
+<meta property="og:title" content="The world fame map — The Atlas">
+<meta property="og:description" content="Where famous figures were born: by country or region, absolute or per capita, from antiquity to today.">
+<meta property="og:image" content="https://dschteingart.github.io/el-atlas-charts/05-pantheon/thumbs/percap-map.en.png">
+<meta property="og:image:alt" content="World map of famous figures by country">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The world fame map — The Atlas">
+<meta name="twitter:description" content="Where famous figures were born: by country or region, absolute or per capita, from antiquity to today.">
+<meta name="twitter:image" content="https://dschteingart.github.io/el-atlas-charts/05-pantheon/thumbs/percap-map.en.png">
+<script>
+  var p = new URLSearchParams(location.search);
+  p.set('lang', 'en');
+  if (document.referrer && document.referrer.indexOf(location.origin) !== 0) p.set('via', document.referrer.split('/').slice(0, 3).join('/'));  // lib/medicion.js
+  location.replace('./percap-map.html?' + p.toString() + location.hash);
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#FAF8F3;color:#1A1A1A;padding:40px;line-height:1.5}a{color:#BE5D32}</style>
+</head>
+<body>
+<p><a href="./percap-map.html?lang=en">The world fame map — The Atlas</a></p>
+</body>
+</html>

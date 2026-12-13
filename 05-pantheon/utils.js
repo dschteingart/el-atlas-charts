@@ -369,6 +369,98 @@ window.addEventListener('load', () => setTimeout(atlasWireClearButtons, 0));
 // de fabrica viaja como URL LIMPIA (nunca se escribe el default, para que los
 // cambios editoriales posteriores le lleguen a quien ya tiene el link) y
 // cualquier desvio escribe el estado completo. Copia local de lib/utils.js.
+// Ruta que debe mostrar la barra de direcciones. Leyendo en inglés muestra la
+// landing -en (misma vista, mismos parámetros); en español, la del gráfico.
+// Por qué: la tarjeta que arman X/WhatsApp sale del HTML estático, y ningún
+// crawler ejecuta JS ni lee ?lang — la única forma de que salga en inglés es
+// compartir la landing. Antes había que cambiar el nombre del archivo a mano al
+// compartir y era imposible acordarse (Daniel pegó el link del gráfico y le
+// salió el card en español, 2026-08-14). Ahora lo que se copia de la barra ya
+// es el link correcto para el idioma que se está leyendo. La página lo declara
+// con <link rel="alternate" hreflang="en" href="./chart-X-en.html">; sin esa
+// declaración no se toca nada.
+// Funciona en los dos sentidos: una página declara la dirección del OTRO idioma
+// y se usa cuando se está leyendo en ese idioma. Los gráficos solo declaran la
+// inglesa (la castellana es la propia página); las portadas de cada número, que
+// son dos páginas reales con toggle, declaran cada una la de su contraparte.
+const ATLAS_RUTA_REAL = (typeof location !== 'undefined') ? location.pathname : '';
+function atlasSharePathname() {
+  try {
+    const lang = ((typeof LANG !== 'undefined' ? LANG : 'es') === 'en') ? 'en' : 'es';
+    const alt = document.querySelector('link[rel="alternate"][hreflang="' + lang + '"]');
+    if (alt) return new URL(alt.getAttribute('href'), location.href).pathname;
+    return ATLAS_RUTA_REAL || location.pathname;
+  } catch (_) { return location.pathname; }
+}
+// En la landing el idioma lo fija la propia página, así que un ?lang= colgado
+// del link anterior sobra y encima se contradice (…-en.html?lang=es).
+function atlasLimpiarLangSiLanding(pathname, searchParams) {
+  if (pathname !== ATLAS_RUTA_REAL) searchParams.delete('lang');
+  return searchParams;
+}
+function atlasSyncSharePath() {
+  try {
+    const p = atlasSharePathname();
+    const sp = atlasLimpiarLangSiLanding(p, new URLSearchParams(location.search));
+    const q = sp.toString();
+    const nueva = p + (q ? '?' + q : '') + location.hash;
+    if (nueva !== location.pathname + location.search + location.hash) {
+      history.replaceState(null, '', nueva);
+    }
+  } catch (_) {}
+}
+// La solapa del navegador también habla el idioma de la página. applyI18n no
+// toca <title> (no es un nodo con data-i18n), así que en inglés la pestaña y el
+// favorito quedaban en castellano. El título inglés viaja en data-title-en, con
+// el mismo texto que ya muestra la tarjeta de la landing …-en.html: así no hay
+// una clave de diccionario nueva por página ni dos redacciones que mantener.
+function atlasSyncDocTitle() {
+  try {
+    const el = document.querySelector('title[data-title-en], title[data-title-es]');
+    if (!el) return;
+    if (!el.dataset.tituloPropio) el.dataset.tituloPropio = document.title;   // el del idioma de la página, tal como vino del HTML
+    const lang = ((typeof LANG !== 'undefined' ? LANG : 'es') === 'en') ? 'en' : 'es';
+    const otroIdioma = (lang === 'en') ? el.dataset.titleEn : el.dataset.titleEs;
+    const nuevo = otroIdioma || el.dataset.tituloPropio;
+    if (nuevo && document.title !== nuevo) document.title = nuevo;
+  } catch (_) {}
+}
+// Un link interno que DECLARA idioma sigue el idioma que se está leyendo. Las
+// portadas en inglés linkean sus gráficos con `?lang=en` fijo: al pasar la
+// portada a español, las tarjetas seguían abriendo el gráfico en inglés. Solo
+// se tocan los links que ya traían el parámetro (marcados la primera vez, para
+// no perderlos cuando se lo saca), y en español se saca — el castellano es el
+// default y la URL limpia es la regla de la casa.
+function atlasSyncLangLinks() {
+  try {
+    const en = ((typeof LANG !== 'undefined' ? LANG : 'es') === 'en');
+    document.querySelectorAll('a[href]').forEach((a) => {
+      const href = a.getAttribute('href') || '';
+      if (!href || href.charAt(0) === '#' || /^[a-z]+:/i.test(href) || href.indexOf('//') === 0) return;
+      const corte = href.indexOf('#');
+      const hash = corte >= 0 ? href.slice(corte) : '';
+      const sinHash = corte >= 0 ? href.slice(0, corte) : href;
+      const partes = sinHash.split('?');
+      const qs = new URLSearchParams(partes[1] || '');
+      if (!qs.has('lang') && a.dataset.langLink !== '1') return;
+      a.dataset.langLink = '1';
+      if (en) qs.set('lang', 'en'); else qs.delete('lang');
+      const q = qs.toString();
+      const nuevo = partes[0] + (q ? '?' + q : '') + hash;
+      if (nuevo !== href) a.setAttribute('href', nuevo);
+    });
+  } catch (_) {}
+}
+// Al cargar y al togglear idioma (los charts sin estado compartible no llaman
+// a atlasSyncUrl, así que necesitan estos dos disparadores).
+if (typeof window !== 'undefined') {
+  const alCambiarIdioma = () => { atlasSyncSharePath(); atlasSyncDocTitle(); atlasSyncLangLinks(); };
+  window.addEventListener('load', () => setTimeout(alCambiarIdioma, 0));
+  document.addEventListener('click', (e) => {
+    if (e.target && e.target.closest && e.target.closest('.lang-toggle')) setTimeout(alCambiarIdioma, 0);
+  }, true);
+}
+
 function atlasSyncUrl(params) {
   try {
     const u = new URL(location.href);
@@ -377,9 +469,10 @@ function atlasSyncUrl(params) {
       if (v === null || v === undefined || v === '') u.searchParams.delete(k);
       else u.searchParams.set(k, String(v));
     });
-    const q = u.searchParams.toString();
-    history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + u.hash);
-  } catch (_) { /* URL invalida o history bloqueado: el chart sigue andando */ }
+    const ruta = atlasSharePathname();
+    const q = atlasLimpiarLangSiLanding(ruta, u.searchParams).toString();
+    history.replaceState(null, '', ruta + (q ? '?' + q : '') + u.hash);
+  } catch (_) { /* URL inválida o history bloqueado: el chart sigue andando */ }
 }
 function atlasUrlParam(k) {
   try { return new URLSearchParams(location.search).get(k); } catch (_) { return null; }
