@@ -48,5 +48,13 @@
     cargar(0, 0);
   })();
 </script>
+<script>
+  // Visitas, descargas y clics (GoatCounter, sin cookies): ver lib/medicion.js. En la copia local no hace nada.
+  if (location.protocol !== 'file:') {
+    const m = document.createElement('script');
+    m.src = '../lib/medicion.js?d=' + new Date().toISOString().slice(0, 10).replace(/-/g, '');
+    document.body.appendChild(m);
+  }
+</script>
 </body>
 </html>

@@ -29,6 +29,7 @@
   // Solo por JS: los crawlers leen el <head> y NO ejecutan esto → ven el card en inglés.
   var p = new URLSearchParams(location.search);
   p.set('lang', 'en');
+  if (document.referrer && document.referrer.indexOf(location.origin) !== 0) p.set('via', document.referrer.split('/').slice(0, 3).join('/'));  // lib/medicion.js
   location.replace('./chart-origenes.html?' + p.toString() + location.hash);
 </script>
 <style>body{font-family:system-ui,sans-serif;background:#FAF8F3;color:#1A1A1A;padding:40px;line-height:1.5}a{color:#BE5D32}</style>

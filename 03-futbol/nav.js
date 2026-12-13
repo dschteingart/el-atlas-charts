@@ -38,6 +38,6 @@ window.ATLAS_NAV = {
   // de este nav.js en los HTML de la carpeta). El mapa de notas (lib/articulos.js)
   // lo pide el motor con un parámetro diario, así que actualizarlo no toca nada.
   var s = document.createElement('script');
-  s.src = '../lib/atlas-nav.js?v=1';
+  s.src = '../lib/atlas-nav.js?v=2';
   document.body.appendChild(s);
 })();

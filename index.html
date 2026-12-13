@@ -267,6 +267,10 @@ function boot() {
   s.src = './lib/articulos.js?d=' + new Date().toISOString().slice(0, 10).replace(/-/g, '');
   s.onload = boot; s.onerror = boot;
   document.body.appendChild(s);
+  // Visitas y clics (GoatCounter, sin cookies): ver lib/medicion.js.
+  var m = document.createElement('script');
+  m.src = './lib/medicion.js?d=' + new Date().toISOString().slice(0, 10).replace(/-/g, '');
+  document.body.appendChild(m);
 })();
 </script>
 </body>

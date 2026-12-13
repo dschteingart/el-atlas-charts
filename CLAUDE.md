@@ -70,10 +70,14 @@ Cada ítem se olvidó al menos una vez:
 - [ ] Entrada en `FILENAMES` de `lib/png-export.js` (ES **y** EN, nombre descriptivo, no `chart-N` genérico)
 - [ ] Thumbs ES + EN en `thumbs/` con el nombre que espera el index, y `og:image`/`twitter:image` válidos (páginas no publicadas: tarjeta de texto, sin og:image roto)
 - [ ] Tarjeta en el index (ES y EN) + entrada en `nav.js` (+ contadores y strings que enumeran charts) + `charts.json`
-- [ ] Landing `-en.html` con OG en inglés que conserva parámetros
+- [ ] Landing `-en.html` con OG en inglés que conserva parámetros y pasa el origen en `?via=` (copiar el `<script>` de una reciente)
 - [ ] `i18n-issue.js` completo en ambos idiomas (barrer los `data-i18n` contra el diccionario)
 - [ ] CSV + PNG + URL compartible + editor + touch, según el contrato de arriba
 - [ ] `?v=` unificado con el resto de la carpeta
+
+## Medición
+
+`lib/medicion.js` cuenta visitas, origen, uso, descargas y clics hacia Substack con GoatCounter, sin cookies. Lo carga `lib/atlas-nav.js`, así que un gráfico nuevo queda medido con tener su `nav.js`. Los botones de descarga se reconocen por `data-i18n="footer-download"` y `"footer-download-png"`: no renombrarlos. Solo cuenta en el sitio publicado y no cuenta el editor `?nl=1`.
 
 ## Disciplina
 
