@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Where do people help strangers the most, and where do they donate the most? — The Atlas</title>
+<meta name="description" content="Share who helped a stranger and share who donated money in the past month, by region and by country. Data from the Gallup World Poll, 147 countries.">
+<meta name="robots" content="noindex">
+
+<!-- Página-landing EN para compartir: el crawler de X/WhatsApp/Substack lee este OG ESTÁTICO
+     (en inglés) y arma el card; al humano lo manda al gráfico real en inglés, CONSERVANDO los
+     parámetros del link. Es la única forma de tener card en inglés: los robots no ejecutan JS
+     ni leen ?lang. -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Atlas · Mapping development from Latin America">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://dschteingart.github.io/el-atlas-charts/09-vinculos/chart-ayudar-donar-en.html">
+<meta property="og:title" content="Where do people help strangers the most, and where do they donate the most? — The Atlas">
+<meta property="og:description" content="Share who helped a stranger and share who donated money in the past month, by region and by country. Data from the Gallup World Poll, 147 countries.">
+<meta property="og:image" content="https://dschteingart.github.io/el-atlas-charts/09-vinculos/thumbs/chart-ayudar-donar.en.png">
+<meta property="og:image:alt" content="Helping strangers and donating money, by region">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Where do people help strangers the most, and where do they donate the most? — The Atlas">
+<meta name="twitter:description" content="Share who helped a stranger and share who donated money in the past month, by region and by country. Data from the Gallup World Poll, 147 countries.">
+<meta name="twitter:image" content="https://dschteingart.github.io/el-atlas-charts/09-vinculos/thumbs/chart-ayudar-donar.en.png">
+
+<script>
+  // Solo por JS: los crawlers leen el <head> y NO ejecutan esto → ven el card en inglés.
+  var p = new URLSearchParams(location.search);
+  p.set('lang', 'en');
+  if (document.referrer && document.referrer.indexOf(location.origin) !== 0) p.set('via', document.referrer.split('/').slice(0, 3).join('/'));  // lib/medicion.js
+  location.replace('./chart-ayudar-donar.html?' + p.toString() + location.hash);
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#FAF8F3;color:#1A1A1A;padding:40px;line-height:1.5}a{color:#BE5D32}</style>
+</head>
+<body>
+<p><a href="./chart-ayudar-donar.html?lang=en">Where do people help strangers the most, and where do they donate the most? — The Atlas</a></p>
+</body>
+</html>

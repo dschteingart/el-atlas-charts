@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-title-en="Where do people feel most respected? — The Atlas">¿En qué regiones la gente se siente tratada con más respeto? — El Atlas</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="El Atlas · Cartografías del desarrollo">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://dschteingart.github.io/el-atlas-charts/09-vinculos/chart-respeto.html">
+<meta property="og:title" content="¿En qué regiones la gente se siente tratada con más respeto? — El Atlas">
+<meta property="og:description" content="Porcentaje que dice haber sido tratado con respeto durante todo el día anterior en 139 países, por región, país por país y como mapa. Datos de la Gallup World Poll 2025.">
+<meta property="og:image" content="https://dschteingart.github.io/el-atlas-charts/09-vinculos/thumbs/chart-respeto.png">
+<meta property="og:image:alt" content="Porcentaje que dice haber sido tratado con respeto, por región">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="¿En qué regiones la gente se siente tratada con más respeto? — El Atlas">
+<meta name="twitter:description" content="Porcentaje que dice haber sido tratado con respeto durante todo el día anterior en 139 países, por región, país por país y como mapa. Datos de la Gallup World Poll 2025.">
+<meta name="twitter:image" content="https://dschteingart.github.io/el-atlas-charts/09-vinculos/thumbs/chart-respeto.png">
+<link rel="alternate" hreflang="en" href="./chart-respeto-en.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../lib/style.css?v=74">
+<link rel="stylesheet" href="../lib/editor.css?v=90">
+<style>
+  .wrap-wide { max-width: 1100px; padding: 6px 20px 10px; }
+  .wrap-wide header { padding-bottom: 4px; margin-bottom: 6px; }
+  .wrap-wide .chart-block { margin: 4px 0 2px; }
+  .wrap-wide .chart-title { margin: 0 0 2px; font-size: 18px; line-height: 1.2; }
+  .wrap-wide .chart-subtitle { margin: 0 0 4px; font-size: 13.5px; line-height: 1.35; }
+  .chart-svg-wrap { margin-top: 2px; position: relative; }
+  .footer { margin-top: 6px; }
+  .footer p { margin: 2px 0; }
+  .footer .download { margin-right: 8px; margin-bottom: 8px; }
+
+  /* ===== encabezado del graficador ===== */
+  .g-eyebrow { font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 2px 0 3px; }
+  .g-lead { font-family: var(--serif); font-size: 14px; line-height: 1.4; color: var(--ink-soft); margin: 0 0 8px; max-width: 720px; }
+
+  /* ===== barra de pestañas (vista) ===== */
+  .g-tabs { display: inline-flex; gap: 2px; border: 1px solid var(--rule); border-radius: 10px; padding: 3px; background: var(--bg-soft); margin: 2px 0 10px; }
+  .g-tabs button { font-family: var(--sans); font-size: 13px; font-weight: 600; padding: 7px 16px; border: none; border-radius: 7px; background: transparent; color: var(--ink-soft); cursor: pointer; transition: background 0.14s ease, color 0.14s ease; white-space: nowrap; }
+  .g-tabs button:hover { color: var(--ink); }
+  .g-tabs button.active { background: var(--accent); color: #fff; }
+  .g-panel { display: none; }
+  @media (max-width: 768px) { .g-tabs { display: flex; width: 100%; } .g-tabs button { flex: 1; padding: 8px 4px; font-size: 12px; } }
+
+  /* ===== controles compartidos ===== */
+  .m-controls { display: flex; align-items: center; gap: 14px; margin: 4px 0 6px; flex-wrap: wrap; }
+  .m-ctrl-group { display: inline-flex; align-items: center; gap: 8px; }
+  .m-ctrl-label { font-family: var(--sans); font-size: 11px; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500; }
+  .m-select { font-family: var(--sans); font-size: 12px; font-weight: 600; padding: 6px 28px 6px 13px; border: 1px solid var(--rule); border-radius: 15px; background-color: var(--bg); color: var(--ink-soft); cursor: pointer; -webkit-appearance: none; appearance: none; outline: none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path d='M1 1l4 4 4-4' fill='none' stroke='%238a8378' stroke-width='1.5'/></svg>"); background-repeat: no-repeat; background-position: right 11px center; }
+  .m-select:focus { border-color: var(--accent); }
+
+  .toggle { display: inline-flex; border: 1px solid var(--rule); border-radius: 15px; overflow: hidden; background: var(--bg); }
+  .toggle button { font-family: var(--sans); font-size: 12px; font-weight: 600; padding: 6px 13px; background: var(--bg); color: var(--ink-soft); border: none; cursor: pointer; white-space: nowrap; transition: background 0.12s ease, color 0.12s ease; }
+  .toggle button + button { border-left: 1px solid var(--rule); }
+  .toggle button.active { background: var(--accent); color: #fff; }
+
+
+
+  /* Buscador y chips: los de lib/style.css. Acá solo la medida del buscador dentro de la fila de controles. */
+  .m-search-wrap { margin: 0; min-width: 200px; max-width: 280px; }
+
+  /* ===== Ranking ===== */
+  .vr-picker-hint { font-family: var(--sans); font-size: 11px; color: var(--ink-muted); font-style: italic; }
+  @media (max-width: 768px) { .vr-picker-hint { display: none; } }
+  .vr-wave-slider, .pf-wave-slider { -webkit-appearance: none; appearance: none; width: 120px; height: 4px; border-radius: 2px; background: var(--grid); outline: none; cursor: pointer; }
+  .vr-wave-slider::-webkit-slider-thumb, .pf-wave-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 2px solid var(--bg); box-shadow: 0 1px 3px rgba(0,0,0,0.18); }
+  .vr-wave-slider::-moz-range-thumb, .pf-wave-slider::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 2px solid var(--bg); }
+  .vr-wave-display, .pf-wave-display { font-family: var(--serif); font-size: 14px; font-weight: 700; color: var(--ink); min-width: 82px; font-variant-numeric: tabular-nums; }
+
+  #vr-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 2px 0 2px; }
+  .vr-leg-item { display: inline-flex; align-items: center; gap: 6px; font-family: var(--sans); font-size: 11.5px; color: var(--ink-soft); cursor: pointer; user-select: none; padding: 2px 4px; border-radius: 6px; transition: background 0.12s ease, opacity 0.15s ease; }
+  .vr-leg-item:hover { background: var(--bg-soft); }
+  .vr-leg-item.vr-leg-off { opacity: 0.38; }
+  .vr-leg-item.vr-leg-off .vr-leg-dot { background: var(--grid) !important; }
+  .vr-leg-item.vr-leg-off { text-decoration: line-through; text-decoration-thickness: 1px; }
+  .vr-leg-dot { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 auto; }
+
+  #tooltip1 .tt-sub { font-size: 10.5px; opacity: 0.75; margin: -1px 0 4px; }
+
+  /* Vista "todos": pared marimekko (clases del motor N°2) */
+  .m-bar { transition: opacity 0.2s; cursor: pointer; }
+  .m-bar.m-dim { opacity: 0.15; }
+  .m-country-label { font-family: var(--sans); font-size: 9.5px; pointer-events: none; transition: opacity 0.2s; }
+  .m-country-label.m-spotlight-label { font-weight: 700; }
+  .m-table-title { font-family: var(--sans); font-size: 10px; font-weight: 600; fill: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.08em; pointer-events: none; }
+  .m-table-rule { stroke: var(--rule); stroke-width: 1; }
+  .m-table-swatch { pointer-events: none; }
+  .m-table-label, .m-table-value { font-family: var(--sans); font-size: 11px; font-weight: 500; fill: var(--ink); pointer-events: none; }
+  .m-table-value { font-variant-numeric: tabular-nums; }
+  .m-table-row-active.m-table-label, .m-table-row-active.m-table-value { font-weight: 700; }
+  .m-table-row-dimmed.m-table-label, .m-table-row-dimmed.m-table-value, .m-table-row-dimmed.m-table-swatch { opacity: 0.25; }
+  #vrm-avg-table-mobile-wrap { display: none; margin-top: 6px; }
+  #vrm-avg-table-mobile { max-width: 440px; }
+  .m-mt-row { display: flex; align-items: center; gap: 8px; padding: 3px 0; font-family: var(--sans); font-size: 12.5px; color: var(--ink); }
+  .m-mt-swatch { width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; }
+  .m-mt-label { flex: 1; }
+  .m-mt-value { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .m-mt-row-active .m-mt-label, .m-mt-row-active .m-mt-value { font-weight: 700; }
+  .m-mt-row-dimmed { opacity: 0.4; }
+
+  /* ===== Evolución (rango de período) ===== */
+  .s-range-block { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 260px; }
+  .s-range-slider { position: relative; flex: 1; height: 20px; min-width: 180px; max-width: 320px; }
+  .s-range-track { position: absolute; top: 50%; left: 0; right: 0; height: 4px; background: var(--grid); border-radius: 2px; transform: translateY(-50%); pointer-events: none; }
+  .s-range-track-active { position: absolute; top: 50%; height: 4px; background: var(--accent); border-radius: 2px; transform: translateY(-50%); pointer-events: none; }
+  .s-range-slider input[type="range"] { position: absolute; top: 0; left: 0; width: 100%; height: 20px; margin: 0; -webkit-appearance: none; appearance: none; background: transparent; pointer-events: none; outline: none; }
+  .s-range-slider input[type="range"]::-webkit-slider-thumb { pointer-events: auto; -webkit-appearance: none; appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 2px solid var(--bg); box-shadow: 0 1px 3px rgba(0,0,0,0.18); }
+  .s-range-slider input[type="range"]::-moz-range-thumb { pointer-events: auto; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 2px solid var(--bg); }
+  .s-range-slider input[type="range"]::-moz-range-track { background: transparent; border: none; }
+  .s-range-display { font-family: var(--serif); font-size: 15px; font-weight: 700; color: var(--ink); min-width: 96px; font-variant-numeric: tabular-nums; text-align: right; }
+
+  /* ===== Mapa ===== */
+  #chart3 path { cursor: pointer; }
+  #tooltip3 { min-width: 150px; }
+  #tooltip3 .tt-row-sub { font-size: 10.5px; opacity: 0.72; }
+  #tooltip3 .tt-muted { opacity: 0.7; font-style: italic; }
+  .vm-play { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--rule); background: var(--bg); color: var(--accent); font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+  .vm-play:hover { border-color: var(--accent); }
+  .vm-play.playing { background: var(--accent); color: #fff; }
+  .vm-wave-slider { -webkit-appearance: none; appearance: none; width: 130px; height: 4px; border-radius: 2px; background: var(--grid); outline: none; cursor: pointer; }
+  .vm-wave-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 2px solid var(--bg); box-shadow: 0 1px 3px rgba(0,0,0,0.18); }
+  .vm-wave-slider::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 2px solid var(--bg); }
+  .vm-wave-display { font-family: var(--serif); font-size: 14px; font-weight: 700; color: var(--ink); min-width: 82px; font-variant-numeric: tabular-nums; }
+
+  /* ===== Perfil ===== */
+  #tooltip4 .tt-sub { font-size: 10.5px; opacity: 0.8; margin-top: 3px; }
+
+  @media (max-width: 768px) {
+    .m-search-wrap { max-width: 100%; }
+    .wrap-wide .chart-title { font-size: 19px; font-weight: 700; line-height: 1.2; margin: 0 0 4px; }
+    .wrap-wide .chart-subtitle { font-size: 12px; font-weight: 400; color: var(--ink-muted); line-height: 1.4; margin: 0 0 8px; }
+    .m-controls .m-ctrl-group { flex-wrap: wrap; }
+  }
+  .m-mobile-collapse { display: none; }
+  .m-mobile-collapse > summary { font-family: var(--sans); font-size: 11px; color: var(--accent); cursor: pointer; padding: 6px 0; list-style: none; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; }
+  .m-mobile-collapse > summary::-webkit-details-marker { display: none; }
+  .m-mobile-collapse > summary::before { content: '+ '; }
+  .m-mobile-collapse[open] > summary::before { content: '\2212 '; }
+  .m-mobile-collapse > p { margin: 4px 0 8px; font-family: var(--sans); font-size: 11px; color: var(--ink-soft); line-height: 1.45; }
+  @media (max-width: 768px) { .m-mobile-collapse { display: block; } .m-desktop-only { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap wrap-wide">
+
+  <header>
+    <div class="top-bar">
+      <div class="brand"><span class="brand-em" data-i18n="brand-name">El Atlas</span> · <span class="brand-topic" data-i18n="brand-topic">Vínculos</span></div>
+      <div class="lang-toggle">
+        <button data-lang="es" class="active">ES</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="g-tabs" id="g-tabs" role="tablist" aria-label="Ver como" data-i18n-aria="g-tabs-aria">
+    <button data-gview="regiones" class="active" data-i18n="g-view-regiones">Regiones</button>
+    <button data-gview="todos" data-i18n="g-view-todos">Todos los países</button>
+    <button data-gview="mapa" data-i18n="g-view-mapa">Mapa</button>
+  </div>
+
+  <!-- GENERADO por tools/build_pagina_respeto.py a partir de chart-comidas.html.
+       ===== Panel: REGIONES (barras) y TODOS LOS PAÍSES (marimekko) =====
+       Un solo motor (comidas-rank.js, state[24]): la pestaña elige la vista. -->
+  <div class="g-panel" id="g-panel-comp">
+    <section class="chart-block" data-chart="24" data-editor-id="n9-respeto" data-editor-caps="sizes">
+      <h2 class="chart-title" data-i18n="c24-title-neutral">¿Cuán bien tratados nos sentimos?</h2>
+      <p class="chart-subtitle" data-i18n="c24-subtitle-tpl">Porcentaje de personas que afirma haber sido tratada con respeto durante todo el día anterior, 2025.</p>
+
+      <div class="m-controls">
+        <div class="m-ctrl-group" style="display:none">
+          <span class="m-ctrl-label" data-i18n="c24-cat-label">Comida</span>
+          <select id="vr-cat-select" class="m-select" aria-label="Comida"></select>
+        </div>
+        <div class="m-ctrl-group">
+          <span class="m-ctrl-label" data-i18n="c24-refs-label">Referencias</span>
+          <div class="toggle" id="vr-refs">
+            <button data-ref="median" class="active" data-i18n="c24-ref-median">Línea de referencia</button>
+            <button data-ref="table" class="active" data-i18n="c24-ref-table">Tabla regional</button>
+          </div>
+        </div>
+        <div class="m-ctrl-group">
+          <span class="m-ctrl-label" data-i18n="c24-stat-label">Estadístico</span>
+          <div class="toggle" id="vr-stat">
+            <button data-stat="mean" class="active" data-i18n="c24-stat-mean">Promedio</button>
+            <button data-stat="median" data-i18n="c24-stat-median">Mediana</button>
+          </div>
+        </div>
+      </div>
+      <div class="m-controls" id="vr-country-picker">
+        <div class="m-ctrl-group">
+          <span class="m-ctrl-label" data-i18n="ctrl-select">Seleccionar</span>
+          <div class="m-search-wrap">
+            <input type="text" id="vr-search" class="m-search-input" data-i18n-placeholder="c24-search-ph" placeholder="Agregar país o región…" autocomplete="off">
+            <div id="vr-search-results" class="m-search-results"></div>
+          </div>
+          <span id="vr-picker-hint" class="vr-picker-hint"></span>
+        </div>
+        <div class="m-selected-chips" id="vr-selected-chips"></div>
+      </div>
+      <div id="vr-legend"></div>
+
+      <div class="chart-svg-wrap">
+        <svg id="chart24" viewBox="0 0 1100 520" preserveAspectRatio="xMidYMid meet"></svg>
+        <div class="tooltip" id="tooltip24"></div>
+      </div>
+      <div id="vrm-avg-table-mobile-wrap">
+        <details class="m-mobile-collapse" style="display:block;">
+          <summary data-i18n="c24-avg-table-title">Promedio por región</summary>
+          <div id="vrm-avg-table-mobile"></div>
+        </details>
+      </div>
+    </section>
+    <div class="footer">
+      <p>
+        <button class="download" data-chart="cm-csv" data-i18n="footer-download">Descargar datos (CSV)</button>
+        <button class="download" data-png="24" data-i18n="footer-download-png">Descargar PNG</button>
+      </p>
+      <div class="footer-row">
+        <p class="sources m-desktop-only" data-i18n="c24-sources"></p>
+        <details class="m-mobile-collapse">
+          <summary data-i18n="ctrl-show-method">Ver metodología y fuentes</summary>
+          <p data-i18n="c24-sources"></p>
+        </details>
+        <a class="attribution" href="https://elatlas.substack.com" target="_blank" rel="noopener" data-i18n="attribution-text" data-i18n-href="attribution-href">El Atlas · Daniel Schteingart</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Panel: MAPA (motor compartido 04-intolerancia/vdem-mapa.js, state[25]) ===== -->
+  <div class="g-panel" id="g-panel-mapa">
+    <section class="chart-block" data-chart="25" data-editor-id="n9-respeto-mapa">
+      <h2 class="chart-title" data-i18n="c25-title-neutral">¿Cuán bien tratados nos sentimos?</h2>
+      <p class="chart-subtitle" data-i18n="c25-subtitle-tpl">Porcentaje de personas que afirma haber sido tratada con respeto durante todo el día anterior, 2025.</p>
+
+      <div class="m-controls">
+        <div class="m-ctrl-group" style="display:none">
+          <span class="m-ctrl-label" data-i18n="c24-cat-label">Comida</span>
+          <select id="vm-cat-select" class="m-select" aria-label="Comida"></select>
+        </div>
+      </div>
+
+      <div class="chart-svg-wrap">
+        <svg id="chart25" viewBox="0 0 1100 580" preserveAspectRatio="xMidYMid meet"></svg>
+        <div class="tooltip" id="tooltip25"></div>
+      </div>
+    </section>
+    <div class="footer">
+      <p>
+        <button class="download" data-chart="cm-csv" data-i18n="footer-download">Descargar datos (CSV)</button>
+        <button class="download" data-png="25" data-i18n="footer-download-png">Descargar PNG</button>
+      </p>
+      <div class="footer-row">
+        <p class="sources m-desktop-only" data-i18n="c25-sources"></p>
+        <details class="m-mobile-collapse">
+          <summary data-i18n="ctrl-show-method">Ver metodología y fuentes</summary>
+          <p data-i18n="c25-sources"></p>
+        </details>
+        <a class="attribution" href="https://elatlas.substack.com" target="_blank" rel="noopener" data-i18n="attribution-text" data-i18n-href="attribution-href">El Atlas · Daniel Schteingart</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="../lib/regions.js?v=74"></script>
+<script src="../lib/i18n.js?v=76"></script>
+<script src="./i18n-issue.js?v=9"></script>
+<script src="./i18n-respeto.js?v=3"></script>
+<script src="../lib/utils.js?v=82"></script>
+<script src="../lib/country-names.js?v=74"></script>
+<script src="./data-respeto.js?v=1"></script>
+<script src="./respeto-adapter.js?v=1"></script>
+<!-- El mapa mundial (2 MB) no se carga acá: lo pide el motor del mapa al abrir
+     esa vista (atlasEnsureGeo en lib/utils.js). -->
+<script src="../lib/editor.js?v=90"></script>
+<script src="./comidas-rank.js?v=19"></script>
+<script src="../04-intolerancia/vdem-mapa.js?v=79"></script>
+<script src="../lib/png-export.js?v=99"></script>
+<script src="../lib/grapher.js?v=75"></script>
+<script>
+  // Una vista del motor de ranking: fija marimekko ('all') o barras ('sel') y redibuja.
+  function cmVista(view) {
+    return function () {
+      if (state[24]) state[24].view = view;
+      var leg = document.getElementById('vr-legend');
+      if (leg) leg.style.display = (view === 'sel') ? 'none' : '';
+      renderVdemRankChips(); vr_buildLegend(); drawVdemRank();
+    };
+  }
+  initGrapher({
+    defaultView: 'regiones',
+    // Selección de las vistas de países (las etiquetas del marimekko). Tiene que coincidir con
+    // VR_DEFAULT_SELECTED de comidas-rank.js: las dos salen de CM_DEFAULT_SEL
+    // (respeto-adapter.js), que en el celular es una lista más corta.
+    defaultSelection: CM_DEFAULT_SEL.slice(),
+    views: [
+      // Vista de entrada: una barra por región (promedio simple de sus países) y una del mundo.
+      // Es el motor de barras del Ranking de comidas; el buscador suma países o saca regiones.
+      { id: 'regiones', panelId: 'g-panel-comp', chartN: 24, catSel: 'vr-cat-select', selKind: 'multi',
+        init: initVdemRank, redrawFull: cmVista('sel'), defaultSelection: CM_SEL_REGIONES.slice() },
+      // Mismo panel y mismo motor (sameAs): el marimekko con todos los países.
+      { id: 'todos', panelId: 'g-panel-comp', chartN: 24, catSel: 'vr-cat-select', selKind: 'multi',
+        sameAs: 'regiones', init: function () {}, redrawFull: cmVista('all') },
+      { id: 'mapa', panelId: 'g-panel-mapa', chartN: 25, catSel: 'vm-cat-select', selKind: 'none',
+        init: initVdemMapa, redrawFull: function () { drawVdemMapa(); } }
+    ]
+  });
+  applyI18n();
+  if (window.__atlasRedraw) window.__atlasRedraw();
+  setupLangToggle(function () {
+    if (window.__atlasRedrawFns) {
+      window.__atlasRedrawFns.forEach(function (fn) { try { fn(); } catch (e) {} });
+    } else if (window.__atlasRedraw) { window.__atlasRedraw(); }
+  });
+</script>
+<div id="chart-nav"></div>
+<script src="./nav.js?v=4"></script>
+</body>
+</html>

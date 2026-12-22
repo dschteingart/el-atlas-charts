@@ -1,0 +1,156 @@
+﻿iso3,region_atlas,comidas,respeto,ayudo,dono,flexibilidad,confianza,expresion,movilidad
+BEN,Sub-Saharan Africa,4.0,80.0,50.95,17.67,,,,
+BWA,Sub-Saharan Africa,6.2,90.0,73.9,9.68,-0.401,,,
+CIV,Sub-Saharan Africa,6.3,83.0,66.55,25.0,-0.125,,,
+CMR,Sub-Saharan Africa,5.8,84.0,69.75,22.1,,,,
+COD,Sub-Saharan Africa,4.5,74.0,67.25,27.07,,,,
+COG,Sub-Saharan Africa,4.3,74.0,71.72,18.65,,,,
+COM,Sub-Saharan Africa,5.6,89.0,59.48,24.5,,,,
+ETH,Sub-Saharan Africa,5.5,58.0,59.73,38.0,,86.74,,
+GAB,Sub-Saharan Africa,6.2,85.0,70.93,15.62,,,,
+GHA,Sub-Saharan Africa,5.0,80.0,66.75,33.5,-0.955,,6.313,
+GIN,Sub-Saharan Africa,7.4,89.0,72.5,33.85,,,,
+GMB,Sub-Saharan Africa,11.2,86.0,71.4,55.55,,,,
+KEN,Sub-Saharan Africa,8.1,80.0,79.9,55.2,-0.38,65.26,,
+LBR,Sub-Saharan Africa,4.3,84.0,81.7,24.9,,,,
+LSO,Sub-Saharan Africa,6.0,88.0,64.17,6.9,,,,
+MDG,Sub-Saharan Africa,7.1,83.0,58.33,21.35,,,,
+MLI,Sub-Saharan Africa,9.5,88.0,55.25,13.6,,,,
+MOZ,Sub-Saharan Africa,8.5,86.0,55.58,19.5,-0.339,,,
+MRT,Sub-Saharan Africa,8.3,88.0,65.53,26.65,,,,
+MUS,Sub-Saharan Africa,8.2,94.0,51.98,32.47,,,,0.059
+MWI,Sub-Saharan Africa,5.2,78.0,73.83,17.82,,,,
+NAM,Sub-Saharan Africa,7.5,75.0,62.33,13.82,,,,
+NER,Sub-Saharan Africa,6.9,85.0,75.45,21.0,,,,
+NGA,Sub-Saharan Africa,6.9,82.0,76.93,41.58,-0.28,61.61,5.505,
+SEN,Sub-Saharan Africa,11.7,92.0,78.25,26.73,,,,
+SLE,Sub-Saharan Africa,5.4,85.0,79.42,28.35,,,,
+SWZ,Sub-Saharan Africa,8.4,,70.03,14.7,,,,
+TCD,Sub-Saharan Africa,7.1,71.0,71.52,34.23,,,,
+TGO,Sub-Saharan Africa,6.5,73.0,52.35,16.03,,,,
+TZA,Sub-Saharan Africa,8.3,85.0,53.2,34.08,,,,
+UGA,Sub-Saharan Africa,8.8,76.0,73.55,31.48,,,,
+ZAF,Sub-Saharan Africa,9.2,89.0,65.5,20.77,,,,
+ZMB,Sub-Saharan Africa,8.4,87.0,75.3,29.73,,,,
+ZWE,Sub-Saharan Africa,6.8,80.0,57.8,10.75,,68.95,,
+AUS,"North America, Australia & New Zealand",8.5,91.0,68.05,57.7,0.076,80.06,4.654,0.138
+CAN,"North America, Australia & New Zealand",8.4,91.0,67.43,57.58,0.146,81.79,4.893,0.175
+GBR,Western Europe,7.5,90.0,56.38,67.72,0.209,84.95,4.25,0.044
+IRL,Western Europe,8.6,91.0,60.48,65.4,0.181,,5.168,
+NZL,"North America, Australia & New Zealand",8.4,92.0,64.85,56.35,,89.62,,0.083
+USA,"North America, Australia & New Zealand",7.9,94.0,73.72,59.35,0.156,71.71,5.242,0.182
+AFG,South Asia,6.9,,48.55,8.7,,,,
+BGD,South Asia,2.7,71.0,74.67,27.6,,91.74,,
+IND,South Asia,4.0,84.0,57.7,34.58,-0.497,79.64,,
+LKA,South Asia,3.2,86.0,66.38,33.9,-0.34,,,
+NPL,South Asia,3.3,71.0,49.62,30.82,,,,
+PAK,South Asia,3.1,78.0,48.12,33.95,,77.5,5.503,
+HKG,East Asia,8.0,90.0,53.88,42.08,,69.33,4.26,-0.338
+JPN,East Asia,3.7,70.0,22.5,15.2,-0.113,64.7,4.271,-0.414
+KOR,East Asia,4.3,77.0,51.45,37.35,-0.113,76.39,4.902,-0.007
+MNG,East Asia,3.0,84.0,47.45,50.55,,74.44,,
+TWN,East Asia,10.1,93.0,59.6,41.48,,78.41,4.712,-0.294
+JAM,Caribbean,6.3,88.0,81.25,18.6,,,,
+ARM,Eastern Europe & Central Asia,7.6,97.0,57.33,12.62,-0.091,72.98,,
+AZE,Eastern Europe & Central Asia,4.5,87.0,63.25,25.85,,66.32,,
+GEO,Eastern Europe & Central Asia,3.3,95.0,67.5,5.65,,81.38,4.569,
+KAZ,Eastern Europe & Central Asia,10.0,84.0,46.65,41.25,-0.103,69.85,,
+KGZ,Eastern Europe & Central Asia,5.5,87.0,62.83,40.35,,80.3,,
+TJK,Eastern Europe & Central Asia,8.7,96.0,65.27,19.5,,75.17,,
+UZB,Eastern Europe & Central Asia,8.7,97.0,56.5,52.1,,72.16,,
+ALB,Eastern Europe & Central Asia,4.7,93.0,54.02,32.92,,69.73,,
+BGR,Eastern Europe & Central Asia,4.4,88.0,47.2,23.82,,71.4,,
+BIH,Eastern Europe & Central Asia,8.6,80.0,50.58,49.42,0.349,69.18,,
+CZE,Eastern Europe & Central Asia,8.7,90.0,63.12,43.02,0.344,78.91,5.293,
+EST,Eastern Europe & Central Asia,2.7,92.0,56.17,42.73,0.361,81.12,5.182,-0.024
+HRV,Eastern Europe & Central Asia,7.5,86.0,33.15,15.75,,71.75,4.745,
+HUN,Eastern Europe & Central Asia,8.4,91.0,72.6,38.45,0.523,83.63,5.273,-0.387
+LTU,Eastern Europe & Central Asia,2.9,85.0,51.73,22.85,,80.96,5.353,
+LVA,Eastern Europe & Central Asia,7.3,93.0,52.33,38.8,0.1,69.27,,
+MDA,Eastern Europe & Central Asia,6.4,89.0,62.95,19.07,,,,
+MKD,Eastern Europe & Central Asia,7.0,87.0,44.52,41.12,,77.54,,
+MNE,Eastern Europe & Central Asia,8.4,87.0,42.45,28.85,,81.84,,
+POL,Eastern Europe & Central Asia,10.7,90.0,23.12,16.58,0.279,75.81,4.393,0.05
+ROU,Eastern Europe & Central Asia,8.2,88.0,52.02,18.07,,44.98,5.545,
+RUS,Eastern Europe & Central Asia,7.1,87.0,64.47,38.33,0.307,70.69,5.015,
+SRB,Eastern Europe & Central Asia,9.1,90.0,44.98,42.08,,65.79,5.109,
+SVK,Eastern Europe & Central Asia,9.5,90.0,43.75,24.9,0.264,84.11,5.534,
+SVN,Eastern Europe & Central Asia,8.7,93.0,47.98,43.6,,68.63,,
+UKR,Eastern Europe & Central Asia,4.1,90.0,75.75,68.25,0.242,76.61,4.98,0.053
+XKX,Eastern Europe & Central Asia,7.6,92.0,62.95,55.45,,,,
+AUT,Western Europe,8.1,88.0,55.25,60.42,-0.12,83.63,5.142,
+BEL,Western Europe,8.3,96.0,52.5,45.03,,,,
+CHE,Western Europe,8.0,89.0,45.75,56.88,,84.51,4.686,
+DEU,Western Europe,7.0,89.0,59.3,53.0,-0.051,80.76,5.276,-0.011
+FRA,Western Europe,7.0,90.0,41.98,37.35,,76.14,4.594,0.213
+LUX,Western Europe,8.5,92.0,48.03,49.23,,,5.113,
+NLD,Western Europe,8.8,94.0,47.83,63.95,0.387,90.47,4.625,0.197
+ARG,Latin America,9.3,96.0,66.7,21.27,0.419,77.99,5.311,
+BOL,Latin America,8.8,93.0,61.67,17.7,,33.69,,
+BRA,Latin America,9.4,96.0,62.3,26.9,0.293,53.73,5.572,0.203
+CHL,Latin America,8.4,95.0,67.38,32.7,0.296,65.93,5.389,0.109
+COL,Latin America,10.1,97.0,61.75,15.6,0.496,45.07,5.724,0.199
+CRI,Latin America,9.2,98.0,69.53,24.85,,,,
+DOM,Latin America,8.7,94.0,71.33,23.48,,,,
+ECU,Latin America,10.4,96.0,59.7,19.07,0.155,38.06,,
+GTM,Latin America,7.6,95.0,62.9,22.6,,48.5,5.703,
+HND,Latin America,7.1,97.0,68.05,32.02,,,,
+MEX,Latin America,9.7,95.0,63.53,21.02,0.286,49.71,5.258,0.359
+NIC,Latin America,6.2,,62.4,25.23,,39.83,,
+PAN,Latin America,8.3,97.0,61.23,20.62,,,,
+PER,Latin America,9.7,96.0,61.4,16.75,0.28,32.58,,
+PRI,Latin America,6.8,,,,,68.42,,0.308
+PRY,Latin America,10.8,98.0,66.88,30.57,,,,
+SLV,Latin America,7.8,98.0,58.2,14.53,,,5.895,
+URY,Latin America,9.8,97.0,67.85,28.23,,59.17,,
+VEN,Latin America,9.2,95.0,76.9,19.02,,55.97,,0.226
+CYP,Western Europe,9.2,90.0,63.03,40.45,,68.04,,
+ESP,Western Europe,9.0,91.0,61.6,41.77,0.268,79.05,,0.128
+GRC,Western Europe,7.5,89.0,57.17,12.45,0.269,61.73,5.03,
+ITA,Western Europe,8.9,91.0,53.67,35.03,0.109,73.63,5.862,
+MLT,Western Europe,8.9,93.0,55.48,66.47,,,,
+PRT,Western Europe,9.5,96.0,52.55,20.52,-0.023,72.96,5.587,0.0
+ARE,Middle East & North Africa,7.6,88.0,62.4,57.3,-0.354,,,
+DZA,Middle East & North Africa,6.3,93.0,62.7,20.9,-0.482,,,
+EGY,Middle East & North Africa,7.5,89.0,69.22,9.12,,85.74,,-0.194
+IRN,Middle East & North Africa,10.6,,69.3,56.5,-0.272,78.83,5.008,
+IRQ,Middle East & North Africa,5.7,84.0,71.33,28.43,,81.41,,
+ISR,Middle East & North Africa,8.4,91.0,57.6,47.7,0.318,,,0.088
+JOR,Middle East & North Africa,3.4,91.0,65.62,13.85,,78.73,,-0.341
+KWT,Middle East & North Africa,7.5,95.0,72.5,45.05,,,,
+LBN,Middle East & North Africa,5.1,94.0,43.33,20.32,,67.08,,-0.163
+LBY,Middle East & North Africa,4.1,87.0,64.88,29.82,,83.98,,-0.255
+MAR,Middle East & North Africa,9.6,85.0,65.75,6.75,,63.25,,-0.139
+PSE,Middle East & North Africa,8.4,93.0,58.4,13.3,,,,-0.269
+SAU,Middle East & North Africa,5.9,94.0,66.4,39.3,-0.424,,5.111,
+TUN,Middle East & North Africa,6.7,93.0,62.75,10.2,,70.18,,-0.222
+TUR,Eastern Europe & Central Asia,6.5,82.0,52.92,20.55,-0.192,82.06,5.616,-0.06
+YEM,Middle East & North Africa,9.4,,48.0,5.5,,,,
+DNK,Western Europe,8.9,93.0,61.9,53.17,,92.05,,
+FIN,Western Europe,7.7,94.0,56.52,41.4,0.231,91.55,,
+ISL,Western Europe,10.1,94.0,49.8,66.45,0.042,92.65,4.372,
+NOR,Western Europe,8.8,95.0,56.65,60.73,,90.94,4.519,
+SWE,Western Europe,9.5,94.0,58.45,57.85,-0.219,89.71,,0.171
+IDN,Southeast Asia,9.0,95.0,63.55,86.92,-0.341,60.86,,
+KHM,Southeast Asia,4.9,79.0,27.25,39.45,,,,
+LAO,Southeast Asia,8.4,63.0,39.58,37.08,,,,
+MMR,Southeast Asia,7.2,73.0,53.45,80.95,,71.5,,
+MYS,Southeast Asia,11.0,95.0,61.08,55.4,-0.141,74.26,5.705,-0.39
+PHL,Southeast Asia,4.0,96.0,66.72,21.73,,75.69,,-0.083
+SGP,Southeast Asia,8.7,93.0,67.25,57.78,-0.257,77.92,,-0.137
+THA,Southeast Asia,9.8,91.0,56.98,61.98,-0.148,85.23,,
+VNM,Southeast Asia,6.2,98.0,49.28,12.45,-0.216,91.42,,
+TTO,Caribbean,,,81.3,39.0,0.18,,,0.164
+CHN,East Asia,,70.0,47.83,28.3,-0.07,83.93,5.01,
+QAT,Middle East & North Africa,,,,,-0.519,,,
+BTN,South Asia,,,,,,,4.92,
+BHR,Middle East & North Africa,,94.0,69.2,53.27,,,,
+BFA,Sub-Saharan Africa,,74.0,61.93,28.9,,,,
+SOM,Sub-Saharan Africa,,78.0,63.65,30.75,,,,
+AND,Western Europe,,,,,,63.41,,
+BLR,Eastern Europe & Central Asia,,,,,,72.6,,
+MAC,East Asia,,,,,,75.78,,
+MDV,South Asia,,,,,,72.63,,
+NIR,Western Europe,,,,,,91.08,,
+BLZ,Caribbean,,,71.0,21.1,,,,
+OMN,Middle East & North Africa,,,71.8,46.8,,,,

@@ -1,0 +1,143 @@
+rank,pais_whr,comidas_compartidas,cenas,almuerzos,iso3
+1,Senegal,11.7,5.7,6.0,SEN
+2,Gambia,11.2,5.2,6.0,GMB
+3,Malaysia,11.0,5.6,5.4,MYS
+4,Paraguay,10.8,5.2,5.6,PRY
+5,Poland,10.7,5.1,5.5,POL
+6,Iran,10.6,5.2,5.4,IRN
+7,Ecuador,10.4,5.2,5.2,ECU
+8,Taiwan Province of China,10.1,5.5,4.7,TWN
+9,Iceland,10.1,5.6,4.4,ISL
+10,Colombia,10.1,5.1,5.0,COL
+11,Kazakhstan,10.0,5.1,4.9,KAZ
+12,Uruguay,9.8,4.9,4.9,URY
+13,Thailand,9.8,5.3,4.6,THA
+14,Peru,9.7,4.8,4.9,PER
+15,Mexico,9.7,4.8,4.9,MEX
+16,Morocco,9.6,4.5,5.0,MAR
+17,Slovakia,9.5,4.7,4.7,SVK
+18,Portugal,9.5,4.9,4.6,PRT
+19,Sweden,9.5,5.1,4.4,SWE
+20,Mali,9.5,4.6,4.9,MLI
+21,Yemen,9.4,4.5,4.9,YEM
+22,Brazil,9.4,4.6,4.8,BRA
+23,Argentina,9.3,4.7,4.7,ARG
+24,Cyprus,9.2,4.6,4.5,CYP
+25,South Africa,9.2,5.0,4.1,ZAF
+26,Costa Rica,9.2,4.6,4.6,CRI
+27,Venezuela,9.2,4.5,4.6,VEN
+28,Serbia,9.1,4.3,4.7,SRB
+29,Indonesia,9.0,4.4,4.5,IDN
+30,Spain,9.0,4.6,4.4,ESP
+31,Italy,8.9,4.6,4.3,ITA
+32,Malta,8.9,5.0,3.9,MLT
+33,Denmark,8.9,4.9,4.0,DNK
+34,Netherlands,8.8,4.8,4.0,NLD
+35,Uganda,8.8,4.4,4.5,UGA
+36,Bolivia,8.8,4.0,4.8,BOL
+37,Norway,8.8,4.9,3.9,NOR
+38,Slovenia,8.7,3.8,4.9,SVN
+39,Czechia,8.7,4.4,4.3,CZE
+40,Singapore,8.7,4.5,4.2,SGP
+41,Uzbekistan,8.7,4.3,4.4,UZB
+42,Dominican Republic,8.7,4.3,4.3,DOM
+43,Tajikistan,8.7,4.3,4.4,TJK
+44,Ireland,8.6,4.7,4.0,IRL
+45,Bosnia Herzegovina,8.6,4.1,4.5,BIH
+46,Luxembourg,8.5,4.4,4.1,LUX
+47,Australia,8.5,4.9,3.6,AUS
+48,Mozambique,8.5,4.1,4.3,MOZ
+49,Hungary,8.4,4.2,4.2,HUN
+50,Israel,8.4,4.4,4.0,ISR
+51,New Zealand,8.4,4.9,3.5,NZL
+52,Eswatini,8.4,4.5,3.9,SWZ
+53,Canada,8.4,4.8,3.6,CAN
+54,Lao PDR,8.4,4.4,4.0,LAO
+55,Montenegro,8.4,3.8,4.6,MNE
+56,Zambia,8.4,4.3,4.1,ZMB
+57,Chile,8.4,3.4,5.0,CHL
+58,State of Palestine,8.4,3.4,5.0,PSE
+59,Panama,8.3,4.3,4.1,PAN
+60,Mauritania,8.3,4.1,4.2,MRT
+61,Belgium,8.3,4.3,3.9,BEL
+62,Tanzania,8.3,4.2,4.0,TZA
+63,Mauritius,8.2,5.1,3.2,MUS
+64,Romania,8.2,4.1,4.0,ROU
+65,Kenya,8.1,4.6,3.4,KEN
+66,Austria,8.1,4.0,4.0,AUT
+67,Switzerland,8.0,4.2,3.9,CHE
+68,Hong Kong SAR of China,8.0,4.4,3.6,HKG
+69,United States,7.9,4.7,3.2,USA
+70,El Salvador,7.8,3.9,3.8,SLV
+71,Finland,7.7,3.8,3.9,FIN
+72,Armenia,7.6,3.7,3.9,ARM
+73,Guatemala,7.6,3.8,3.8,GTM
+74,United Arab Emirates,7.6,3.8,3.8,ARE
+75,Kosovo,7.6,3.5,4.0,XKX
+76,Croatia,7.5,3.2,4.3,HRV
+77,Greece,7.5,3.2,4.3,GRC
+78,Egypt,7.5,3.6,3.9,EGY
+79,Kuwait,7.5,3.6,3.9,KWT
+80,Namibia,7.5,4.1,3.4,NAM
+81,United Kingdom,7.5,4.2,3.2,GBR
+82,Guinea,7.4,3.9,3.4,GIN
+83,Latvia,7.3,3.8,3.5,LVA
+84,Myanmar,7.2,3.5,3.6,MMR
+85,Madagascar,7.1,3.6,3.5,MDG
+86,Russian Federation,7.1,3.6,3.5,RUS
+87,Chad,7.1,3.8,3.3,TCD
+88,Honduras,7.1,3.5,3.6,HND
+89,France,7.0,3.6,3.4,FRA
+90,North Macedonia,7.0,3.0,4.0,MKD
+91,Germany,7.0,3.6,3.4,DEU
+92,Nigeria,6.9,4.1,2.8,NGA
+93,Afghanistan,6.9,3.5,3.4,AFG
+94,Niger,6.9,3.5,3.4,NER
+95,Puerto Rico,6.8,3.7,3.1,PRI
+96,Zimbabwe,6.8,4.3,2.4,ZWE
+97,Tunisia,6.7,3.4,3.4,TUN
+98,Togo,6.5,3.7,2.8,TGO
+99,Türkiye,6.5,3.8,2.6,TUR
+100,Republic of Moldova,6.4,3.3,3.1,MDA
+101,Algeria,6.3,3.1,3.2,DZA
+102,Jamaica,6.3,4.3,2.0,JAM
+103,Côte d’Ivoire,6.3,3.6,2.7,CIV
+104,Nicaragua,6.2,3.0,3.2,NIC
+105,Gabon,6.2,3.4,2.8,GAB
+106,Botswana,6.2,3.5,2.7,BWA
+107,Viet Nam,6.2,3.0,3.2,VNM
+108,Lesotho,6.0,3.2,2.8,LSO
+109,Saudi Arabia,5.9,2.8,3.0,SAU
+110,Cameroon,5.8,3.0,2.8,CMR
+111,Iraq,5.7,2.8,2.9,IRQ
+112,Northern Cyprus,5.7,2.9,2.8,
+113,Comoros,5.6,3.2,2.4,COM
+114,Kyrgyzstan,5.5,2.6,2.9,KGZ
+115,Ethiopia,5.5,2.6,2.9,ETH
+116,Sierra Leone,5.4,3.2,2.2,SLE
+117,Malawi,5.2,2.5,2.7,MWI
+118,Lebanon,5.1,2.0,3.1,LBN
+119,Ghana,5.0,3.1,1.9,GHA
+120,Cambodia,4.9,2.4,2.5,KHM
+121,Albania,4.7,2.2,2.4,ALB
+122,DR Congo,4.5,3.0,1.5,COD
+123,Azerbaijan,4.5,2.3,2.2,AZE
+124,Bulgaria,4.4,2.2,2.2,BGR
+125,Congo,4.3,2.2,2.0,COG
+126,Liberia,4.3,2.3,2.0,LBR
+127,Republic of Korea,4.3,1.6,2.7,KOR
+128,Libya,4.1,2.1,2.1,LBY
+129,Ukraine,4.1,1.7,2.4,UKR
+130,Benin,4.0,2.3,1.8,BEN
+131,Philippines,4.0,1.8,2.3,PHL
+132,India,4.0,2.0,2.0,IND
+133,Japan,3.7,1.8,1.9,JPN
+134,Jordan,3.4,1.4,2.0,JOR
+135,Georgia,3.3,1.9,1.4,GEO
+136,Nepal,3.3,1.6,1.6,NPL
+137,Sri Lanka,3.2,1.4,1.8,LKA
+138,Pakistan,3.1,1.4,1.7,PAK
+139,Mongolia,3.0,1.1,1.9,MNG
+140,Lithuania,2.9,1.3,1.6,LTU
+141,Estonia,2.7,1.1,1.6,EST
+142,Bangladesh,2.7,1.3,1.4,BGD

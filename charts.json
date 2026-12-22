@@ -1,6 +1,6 @@
 {
   "descripcion": "Catálogo de los gráficos publicados de El Atlas. Lo usan (a futuro) la galería de revisión y las sesiones de Claude Code como mapa del repo. Actualizar al agregar un chart (parte del checklist de integración).",
-  "actualizado": "2026-11-19",
+  "actualizado": "2026-12-22",
   "numeros": [
     {
       "numero": "1",
@@ -508,6 +508,56 @@
           "archivo": "chart-convergencia.html",
           "tipo": "líneas anuales con buscador de países y slider de período",
           "tema": "PIB per cápita a PPA como porcentaje del de Estados Unidos (Banco Mundial), 1990-2025; de fábrica, Turquía, Europa oriental (agregado propio: 11 miembros de la UE de Europa central y oriental, ponderados por población) y América Latina y el Caribe"
+        }
+      ]
+    },
+    {
+      "numero": "9",
+      "slug": "vinculos",
+      "carpeta": "09-vinculos",
+      "titulo": "La extraña forma latinoamericana de estar juntos",
+      "en": "index-en.html + toggle + ?lang=en; para COMPARTIR en inglés, landings chart-<slug>-en.html (OG en inglés + redirect que conserva los parámetros del link)",
+      "formato": "tres motores: comidas-rank.js con lib/grapher.js (marimekko, ranking y mapa en una página; lo reusa el trato respetuoso con respeto-adapter.js), puntos.js (rankings y paneles de puntos, un chart por página según PT_PAGE) y sintesis.js (tabla de calor por región o país); promedio mundial como referencia y selector promedio/mediana; regiones de la casa; datos generados por insumos/riqueza-relacional",
+      "charts": [
+        {
+          "archivo": "chart-comidas.html",
+          "tipo": "marimekko de todos los países, ranking de una selección y mapa (tres vistas)",
+          "tema": "almuerzos y cenas compartidos por semana, de 0 a 14 (World Happiness Report 2025 sobre la Gallup World Poll 2022-2023), 141 países, con tabla de promedios o medianas regionales"
+        },
+        {
+          "archivo": "chart-libertad.html",
+          "tipo": "doble ranking de puntos horizontales",
+          "tema": "movilidad relacional (Thomson et al. 2018, 39 países y territorios) y flexibilidad de las normas sociales (Eriksson et al. 2021, 57 países)"
+        },
+        {
+          "archivo": "chart-expresion-ranking.html",
+          "tipo": "ranking de puntos horizontales",
+          "tema": "frecuencia con que se expresan las emociones, en una escala de 1 a 9 (Yeung et al. 2026 y Krys et al. 2022), 48 países"
+        },
+        {
+          "archivo": "chart-respeto.html",
+          "tipo": "marimekko de todos los países, ranking de una selección y mapa (tres vistas)",
+          "tema": "porcentaje que dice haber sido tratado con respeto el día anterior (Gallup World Poll 2025), 139 países, con tabla de promedios o medianas regionales"
+        },
+        {
+          "archivo": "chart-confianza-panel.html",
+          "tipo": "panel de cuatro dispersiones contra el PIB per cápita",
+          "tema": "confianza en los vecinos, en los conocidos, en quienes se ve por primera vez y en la mayoría de la gente (Encuesta Mundial de Valores y Estudio Europeo de Valores, 2017-2023, 91 países) contra el PIB per cápita a PPA (Banco Mundial), con recta de ajuste y América Latina en terracota"
+        },
+        {
+          "archivo": "chart-ayudar-donar.html",
+          "tipo": "doble ranking de puntos horizontales por región",
+          "tema": "porcentaje que ayudó a un desconocido y porcentaje que donó dinero en el último mes (Gallup World Poll, datos del World Happiness Report, promedio 2022-2025), 147 países agrupados en las regiones de la casa"
+        },
+        {
+          "archivo": "chart-solidaridad.html",
+          "tipo": "puntos pareados",
+          "tema": "participación en organizaciones, voluntariado, donaciones y ayuda a un desconocido según la confianza social percibida, alta o baja (Global Flourishing Study, ola 1), 23 países y territorios"
+        },
+        {
+          "archivo": "chart-sintesis.html",
+          "tipo": "tabla de calor por región, con vista por país",
+          "tema": "síntesis de los indicadores de la nota (comidas compartidas, libertad de vínculos, flexibilidad de las normas, expresión de emociones positivas, trato respetuoso, confianza en los vecinos, ayuda a desconocidos y donaciones) para las regiones de la casa"
         }
       ]
     }

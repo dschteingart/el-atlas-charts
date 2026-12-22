@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Where do people feel most respected? — The Atlas</title>
+<meta name="description" content="Share who say they were treated with respect all day yesterday in 139 countries, by region, country by country and as a map. Data from the Gallup World Poll 2025.">
+<meta name="robots" content="noindex">
+
+<!-- Página-landing EN para compartir: el crawler de X/WhatsApp/Substack lee este OG ESTÁTICO
+     (en inglés) y arma el card; al humano lo manda al gráfico real en inglés, CONSERVANDO los
+     parámetros del link (vista, categoría, ola, países…). Es la única forma de tener card en
+     inglés: los robots no ejecutan JS ni leen ?lang. Criterio de los títulos: la pregunta que el
+     gráfico responde, entendible sin contexto y válida para cualquier estado del graficador. -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Atlas · Mapping development from Latin America">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://dschteingart.github.io/el-atlas-charts/09-vinculos/chart-respeto-en.html">
+<meta property="og:title" content="Where do people feel most respected? — The Atlas">
+<meta property="og:description" content="Share who say they were treated with respect all day yesterday in 139 countries, by region, country by country and as a map. Data from the Gallup World Poll 2025.">
+<meta property="og:image" content="https://dschteingart.github.io/el-atlas-charts/09-vinculos/thumbs/chart-respeto.en.png">
+<meta property="og:image:alt" content="Share who say they were treated with respect, by region">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Where do people feel most respected? — The Atlas">
+<meta name="twitter:description" content="Share who say they were treated with respect all day yesterday in 139 countries, by region, country by country and as a map. Data from the Gallup World Poll 2025.">
+<meta name="twitter:image" content="https://dschteingart.github.io/el-atlas-charts/09-vinculos/thumbs/chart-respeto.en.png">
+
+<script>
+  // Solo por JS: los crawlers leen el <head> y NO ejecutan esto → ven el card en inglés.
+  var p = new URLSearchParams(location.search);
+  p.set('lang', 'en');
+  if (document.referrer && document.referrer.indexOf(location.origin) !== 0) p.set('via', document.referrer.split('/').slice(0, 3).join('/'));  // lib/medicion.js
+  location.replace('./chart-respeto.html?' + p.toString() + location.hash);
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#FAF8F3;color:#1A1A1A;padding:40px;line-height:1.5}a{color:#BE5D32}</style>
+</head>
+<body>
+<p><a href="./chart-respeto.html?lang=en">Where do people feel most respected? — The Atlas</a></p>
+</body>
+</html>
